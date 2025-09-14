@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/wings-cafe1/static/css/main.0503d1d2.css",
+    "main.js": "/wings-cafe1/static/js/main.3088f70c.js",
+    "index.html": "/wings-cafe1/index.html",
+    "main.0503d1d2.css.map": "/wings-cafe1/static/css/main.0503d1d2.css.map",
+    "main.3088f70c.js.map": "/wings-cafe1/static/js/main.3088f70c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0503d1d2.css",
+    "static/js/main.3088f70c.js"
+  ]
+}
